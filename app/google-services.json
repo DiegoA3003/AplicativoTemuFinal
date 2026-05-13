@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "166338712665",
+    "project_id": "proyectofinal-392e6",
+    "storage_bucket": "proyectofinal-392e6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:166338712665:android:15880df59a35337e434d48",
+        "android_client_info": {
+          "package_name": "com.example.proyectofinal"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "166338712665-1ifvli99d4d9sq7e4r4aa8q1qo0thf42.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB076qzwaVbLLP4VfZmKItrUpfDRf4B6d8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "166338712665-1ifvli99d4d9sq7e4r4aa8q1qo0thf42.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
